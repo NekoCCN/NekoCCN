@@ -137,7 +137,7 @@ def encode_svg(image, groups, days, counts, fraction, waxing, unit):
         if not (10 < x < 258 and 62 < y < 145):
             drops.append(f'M{x} {y}l-2 4')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="692" viewBox="0 0 600 346" role="img" aria-labelledby="title desc">
-<title id="title">Chulise · 迷失者 — City Lights</title><desc id="desc">{html.escape(desc)} I am failed. I am completed.</desc>
+<title id="title">Chulise — City Lights</title><desc id="desc">{html.escape(desc)} I am failed. I am completed.</desc>
 <style>image{{image-rendering:pixelated}}.lights{{animation:light .28s ease-out backwards}}@keyframes light{{from{{opacity:0}}to{{opacity:1}}}}.rain{{animation:rain 1.8s linear infinite}}@keyframes rain{{0%{{opacity:0;transform:translate(0,0)}}35%{{opacity:.34}}100%{{opacity:0;transform:translate(-4px,8px)}}}}@media(prefers-reduced-motion:reduce){{.lights,.rain{{animation:none}}}}</style>
 <image width="600" height="346" xlink:href="data:image/png;base64,{bg}"/>
 <g shape-rendering="crispEdges">{''.join(groups_svg)}</g>
